@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech God | Full-Stack Project Library</title>
+    <!-- Use Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom styles for a cleaner look and transitions */
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+            background-color: #0f172a; /* Very dark charcoal background for dark mode */
+            color: #ffffff; /* Pure white text for optimal contrast */
+        }
+
+        /* Animations for sections */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in-up.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #1e293b;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #4a5568;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6b7280;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-gray-900/90 backdrop-blur-md shadow-lg">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">Tech God</a>
+            <div class="hidden md:flex space-x-6 lg:space-x-8 items-center">
+                <!-- Navigation links -->
+                <a href="#home" class="text-gray-200 hover:text-indigo-400 transition-colors duration-200">Home</a>
+                <a href="#projects" class="text-gray-200 hover:text-indigo-400 transition-colors duration-200">Projects</a>
+                <a href="#about" class="text-gray-200 hover:text-indigo-400 transition-colors duration-200">About</a>
+                <a href="#contact" class="text-gray-200 hover:text-indigo-400 transition-colors duration-200">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-24">
+
+        <!-- Hero Section -->
+        <section id="home" class="text-center py-24 flex flex-col items-center justify-center fade-in-up">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-4 max-w-4xl">
+                The Tech God Project Library
+            </h1>
+            <p class="text-lg sm:text-xl text-gray-400 mb-8 max-w-2xl">
+                Explore high-quality, full-stack projects. Each project comes with a comprehensive YouTube tutorial and is available for purchase.
+            </p>
+            <a href="#projects" class="inline-block px-8 py-3 text-lg font-bold text-white bg-indigo-600 rounded-full hover:bg-indigo-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                Explore Projects
+            </a>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-12 fade-in-up">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-white mb-12">
+                Featured Full-Stack Projects
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1: E-commerce Platform -->
+                <!-- The card has a white background, so the text inside is explicitly set to black. -->
+                <div class="bg-white text-gray-900 rounded-xl shadow-2xl hover:shadow-2xl transition-all duration-300 overflow-hidden fade-in-up">
+                    <img src="https://placehold.co/600x400/292F6B/E2E8F0?text=E-commerce+App" alt="Full-Stack E-commerce App" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold">E-commerce Platform</h3>
+                        <p class="mt-2 text-gray-600">A full-stack e-commerce site built with React, Node.js, and Stripe integration.</p>
+                        <div class="mt-4 flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-2">
+                            <!-- Link to Superprofile for purchase -->
+                            <a href="https://your-superprofile-link.com/ecommerce-project" target="_blank" class="flex-1 text-center px-4 py-2 font-bold text-white bg-indigo-600 rounded-full hover:bg-indigo-700 transition-colors duration-200">
+                                Buy Project
+                            </a>
+                            <!-- Link to YouTube tutorial -->
+                            <a href="https://www.youtube.com/watch?v=your-video-id-1" target="_blank" class="flex-1 text-center px-4 py-2 font-bold text-indigo-700 border-2 border-indigo-700 rounded-full hover:bg-indigo-100 transition-colors duration-200">
+                                <i class="fab fa-youtube mr-2"></i>Watch Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2: Real-Time Chat App -->
+                <!-- The card has a white background, so the text inside is explicitly set to black. -->
+                <div class="bg-white text-gray-900 rounded-xl shadow-2xl hover:shadow-2xl transition-all duration-300 overflow-hidden fade-in-up">
+                    <img src="https://placehold.co/600x400/185E3B/E2E8F0?text=Chat+App" alt="Real-Time Chat App" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold">Real-Time Chat App</h3>
+                        <p class="mt-2 text-gray-600">A scalable chat application with WebSocket technology and user authentication.</p>
+                        <div class="mt-4 flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-2">
+                            <!-- Link to Superprofile for purchase -->
+                            <a href="https://your-superprofile-link.com/chat-app-project" target="_blank" class="flex-1 text-center px-4 py-2 font-bold text-white bg-indigo-600 rounded-full hover:bg-indigo-700 transition-colors duration-200">
+                                Buy Project
+                            </a>
+                            <!-- Link to YouTube tutorial -->
+                            <a href="https://www.youtube.com/watch?v=your-video-id-2" target="_blank" class="flex-1 text-center px-4 py-2 font-bold text-indigo-700 border-2 border-indigo-700 rounded-full hover:bg-indigo-100 transition-colors duration-200">
+                                <i class="fab fa-youtube mr-2"></i>Watch Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 3: Project Management Tool -->
+                <!-- The card has a white background, so the text inside is explicitly set to black. -->
+                <div class="bg-white text-gray-900 rounded-xl shadow-2xl hover:shadow-2xl transition-all duration-300 overflow-hidden fade-in-up">
+                    <img src="https://placehold.co/600x400/9B441B/E2E8F0?text=Management+Tool" alt="Project Management Tool" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold">Project Management Tool</h3>
+                        <p class="mt-2 text-gray-600">A full-featured project management and collaboration tool with Kanban boards.</p>
+                        <div class="mt-4 flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-2">
+                            <!-- Link to Superprofile for purchase -->
+                            <a href="https://your-superprofile-link.com/management-tool" target="_blank" class="flex-1 text-center px-4 py-2 font-bold text-white bg-indigo-600 rounded-full hover:bg-indigo-700 transition-colors duration-200">
+                                Buy Project
+                            </a>
+                            <!-- Link to YouTube tutorial -->
+                            <a href="https://www.youtube.com/watch?v=your-video-id-3" target="_blank" class="flex-1 text-center px-4 py-2 font-bold text-indigo-700 border-2 border-indigo-700 rounded-full hover:bg-indigo-100 transition-colors duration-200">
+                                <i class="fab fa-youtube mr-2"></i>Watch Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-12 fade-in-up">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-white mb-12">
+                About Tech God
+            </h2>
+            <div class="flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-12">
+                <div class="w-48 h-48 rounded-full overflow-hidden shadow-xl border-4 border-indigo-400 transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/400x400/31415A/E2E8F0?text=Tech+God" alt="Tech God" class="w-full h-full object-cover">
+                </div>
+                <div class="max-w-2xl text-center md:text-left">
+                    <p class="text-lg text-gray-400">
+                        Hello, I'm Tech God, a passionate full-stack developer and a dedicated educator. I create production-ready projects and provide in-depth tutorials on my YouTube channel. This website serves as a central library for all my projects, allowing you to easily browse, watch the tutorials, and purchase the code to kickstart your own development.
+                    </p>
+                    <div class="mt-6 flex justify-center md:justify-start space-x-4">
+                        <a href="https://youtube.com/@techgod" target="_blank" class="text-gray-300 hover:text-red-500 transition-colors duration-200" aria-label="YouTube">
+                            <i class="fab fa-youtube fa-2x"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-blue-600 transition-colors duration-200" aria-label="Twitter">
+                            <i class="fab fa-twitter fa-2x"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-gray-50 transition-colors duration-200" aria-label="GitHub">
+                            <i class="fab fa-github fa-2x"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <!-- The contact form has a white background, so the text inside is explicitly set to black. -->
+        <section id="contact" class="py-12 fade-in-up">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-white mb-12">
+                Get in Touch
+            </h2>
+            <div class="max-w-xl mx-auto bg-white text-gray-900 p-8 rounded-xl shadow-2xl">
+                <form>
+                    <div class="mb-4">
+                        <!-- Labels now have a strong black text color -->
+                        <label for="name" class="block font-semibold mb-2">Name</label>
+                        <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-gray-100 text-gray-900">
+                    </div>
+                    <div class="mb-4">
+                        <!-- Labels now have a strong black text color -->
+                        <label for="email" class="block font-semibold mb-2">Email</label>
+                        <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-gray-100 text-gray-900">
+                    </div>
+                    <div class="mb-6">
+                        <!-- Labels now have a strong black text color -->
+                        <label for="message" class="block font-semibold mb-2">Message</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-gray-100 text-gray-900"></textarea>
+                    </div>
+                    <button type="submit" class="w-full px-4 py-2 font-bold text-white bg-indigo-600 rounded-lg hover:bg-indigo-700 transition-colors duration-200">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 mt-12">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2024 Tech God. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for scroll animations -->
+    <script>
+        // Intersection Observer for scroll animations
+        const sections = document.querySelectorAll('.fade-in-up');
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.2
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
